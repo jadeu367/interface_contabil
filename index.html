@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO & Meta Tags para WhatsApp / Google -->
+    <title>Vértice Digital | Criação de Landing Pages e Posicionamento para Empresas</title>
+    <meta name="description" content="Transformamos a fachada digital da sua empresa em uma máquina de atrair clientes qualificados todos os dias pelo WhatsApp.">
+    <meta property="og:title" content="Vértice Digital | Posicionamento e Páginas de Alta Conversão">
+    <meta property="og:description" content="Pare de perder clientes para concorrentes inferiores. Veja como elevar o valor percebido da sua empresa.">
+    <meta property="og:type" content="website">
+    <!-- Descomente a linha abaixo quando colocar sua imagem na pasta assets -->
+    <!-- <meta property="og:image" content="./assets/og-image.jpg"> -->
+
+    <!-- Fontes Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Ícones Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: '#090D16',
+                        card: '#111827',
+                        gold: '#F59E0B',
+                        goldHover: '#D97706'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glass-card {
+            background: rgba(17, 24, 39, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .gold-glow {
+            box-shadow: 0 0 40px -10px rgba(245, 158, 11, 0.25);
+        }
+    </style>
+</head>
+<body class="bg-dark text-slate-200 antialiased selection:bg-gold selection:text-dark">
+
+    <!-- NAVBAR -->
+    <header class="fixed top-0 w-full z-50 glass-card border-b border-white/5">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-dark font-display font-extrabold text-xl">
+                    V
+                </div>
+                <span class="font-display font-bold text-xl tracking-tight text-white">
+                    VÉRTICE<span class="text-gold">.</span>
+                </span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#comparativo" class="hover:text-gold transition">Por que mudar?</a>
+                <a href="#projetos" class="hover:text-gold transition">Exemplos Práticos</a>
+                <a href="#diagnostico" class="hover:text-gold transition">Simulador</a>
+                <a href="#faq" class="hover:text-gold transition">Dúvidas</a>
+            </nav>
+
+            <a href="https://wa.me/5511999999999?text=Olá!%20Vi%20seu%20site%20e%20quero%20saber%20como%20melhorar%20a%20imagem%20digital%20da%20minha%20empresa." 
+               target="_blank"
+               class="bg-gold hover:bg-goldHover text-dark font-semibold text-sm px-5 py-2.5 rounded-lg transition flex items-center gap-2">
+                <span>Falar no WhatsApp</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="pt-32 pb-20 md:pt-40 md:pb-28 px-4 sm:px-6 relative overflow-hidden">
+        <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Texto Principal -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-semibold uppercase tracking-wider">
+                    <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+                    Posicionamento & Vendas para Empresas
+                </div>
+                
+                <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[54px] text-white leading-[1.12] tracking-tight">
+                    Sua empresa entrega um serviço excelente, mas sua <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 to-amber-500">fachada digital</span> ainda parece amadora?
+                </h1>
+                
+                <p class="text-slate-400 text-lg sm:text-xl leading-relaxed max-w-2xl">
+                    Criamos páginas interativas de alta autoridade que fazem o cliente confiar na sua empresa nos primeiros 5 segundos, parar de pedir desconto e chamar pronto para fechar no WhatsApp.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                    <a href="#diagnostico" class="bg-gold hover:bg-goldHover text-dark font-bold px-7 py-4 rounded-xl text-center transition shadow-lg shadow-amber-500/20 flex items-center justify-center gap-2">
+                        <span>Fazer Diagnóstico Gratuito</span>
+                        <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#projetos" class="glass-card hover:bg-white/5 text-white font-semibold px-7 py-4 rounded-xl text-center transition">
+                        Ver Modelos por Setor
+                    </a>
+                </div>
+
+                <div class="pt-4 flex items-center gap-6 text-xs text-slate-400">
+                    <div class="flex items-center gap-1.5">
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+                        <span>Entrega em até 5 dias</span>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+                        <span>100% adaptado para celular</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card Interativo Hero -->
+            <div class="lg:col-span-5">
+                <div class="glass-card rounded-2xl p-6 gold-glow relative">
+                    <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-5">
+                        <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Simulação de Impacto</span>
+                        <div class="flex gap-1.5" id="hero-tabs">
+                            <button onclick="switchHeroPreview('clinica')" class="hero-tab active px-2.5 py-1 rounded text-xs font-semibold bg-gold text-dark transition">Clínica</button>
+                            <button onclick="switchHeroPreview('contabil')" class="hero-tab px-2.5 py-1 rounded text-xs font-semibold bg-white/5 text-slate-300 hover:bg-white/10 transition">Contábil</button>
+                            <button onclick="switchHeroPreview('advocacia')" class="hero-tab px-2.5 py-1 rounded text-xs font-semibold bg-white/5 text-slate-300 hover:bg-white/10 transition">Advocacia</button>
+                        </div>
+                    </div>
+
+                    <div id="hero-preview-content" class="space-y-4">
+                        <!-- Preenchido via JS -->
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ANTES E DEPOIS -->
+    <section id="comparativo" class="py-20 px-4 sm:px-6 border-t border-white/5 bg-slate-950/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mb-4">
+                    O que muda quando você profissionaliza sua vitrine
+                </h2>
+                <p class="text-slate-400">
+                    Na internet, o cliente julga o valor do seu serviço pela aparência da sua página antes mesmo de falar com você.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Cenário Amador -->
+                <div class="rounded-2xl p-8 bg-red-950/10 border border-red-500/20 space-y-5">
+                    <div class="inline-flex items-center gap-2 text-red-400 font-semibold text-sm">
+                        <i data-lucide="x-circle" class="w-5 h-5"></i>
+                        <span>Empresa sem página profissional</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white">Perde vendas silenciosamente todos os dias</h3>
+                    <ul class="space-y-3.5 text-slate-400 text-sm">
+                        <li class="flex items-start gap-3">
+                            <span class="text-red-400 font-bold">✕</span>
+                            <span>Cliente pesquisa no Google, não acha nada e fecha com o concorrente.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-red-400 font-bold">✕</span>
+                            <span>Quem chega pelo Instagram acha que é pequeno e só pergunta "qual o preço?".</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-red-400 font-bold">✕</span>
+                            <span>Você precisa explicar tudo do zero para cada curioso no WhatsApp.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Cenário Profissional -->
+                <div class="rounded-2xl p-8 bg-emerald-950/10 border border-emerald-500/25 space-y-5 relative">
+                    <div class="inline-flex items-center gap-2 text-emerald-400 font-semibold text-sm">
+                        <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                        <span>Com Vitrine Digital Interativa</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white">Autoridade imediata e clientes prontos</h3>
+                    <ul class="space-y-3.5 text-slate-300 text-sm">
+                        <li class="flex items-start gap-3">
+                            <span class="text-emerald-400 font-bold">✓</span>
+                            <span>Visual executivo que transmite segurança e justifica cobrar o preço justo.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-emerald-400 font-bold">✓</span>
+                            <span>Simuladores e botões inteligentes que filtram curiosos antes do contato.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-emerald-400 font-bold">✓</span>
+                            <span>Funciona 24 horas por dia no celular apresentando seus diferenciais.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VITRINE DE PROJETOS -->
+    <section id="projetos" class="py-20 px-4 sm:px-6 border-t border-white/5">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mb-3">
+                        Estruturas prontas para o seu segmento
+                    </h2>
+                    <p class="text-slate-400 max-w-xl">
+                        Clique nos filtros abaixo para ver como adaptamos a comunicação para cada tipo de empresa.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap gap-2" id="portfolio-filters">
+                    <button onclick="filterCases('todos')" class="filter-btn active px-4 py-2 rounded-lg text-xs font-semibold bg-gold text-dark transition">Todos</button>
+                    <button onclick="filterCases('saude')" class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold bg-white/5 text-slate-300 hover:bg-white/10 transition">Saúde & Estética</button>
+                    <button onclick="filterCases('servicos')" class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold bg-white/5 text-slate-300 hover:bg-white/10 transition">Contabilidade & Direito</button>
+                    <button onclick="filterCases('comercio')" class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold bg-white/5 text-slate-300 hover:bg-white/10 transition">Comércio & Imóveis</button>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6" id="cases-grid">
+                <!-- Cards injetados via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- SIMULADOR / QUIZ INTERATIVO -->
+    <section id="diagnostico" class="py-20 px-4 sm:px-6 border-t border-white/5 bg-slate-950/60">
+        <div class="max-w-3xl mx-auto">
+            <div class="glass-card rounded-3xl p-8 sm:p-10 gold-glow">
+                <div class="text-center mb-8">
+                    <span class="text-gold text-xs font-bold uppercase tracking-widest">Diagnóstico Express</span>
+                    <h2 class="font-display font-bold text-2xl sm:text-3xl text-white mt-2">
+                        Descubra o modelo ideal para a sua empresa
+                    </h2>
+                    <p class="text-slate-400 text-sm mt-2">Responda 2 perguntas rápidas para receber uma recomendação personalizada.</p>
+                </div>
+
+                <div id="quiz-container" class="space-y-6">
+                    <!-- Passo 1 -->
+                    <div id="quiz-step-1" class="space-y-4">
+                        <p class="font-semibold text-white text-base">1. Como sua empresa atrai clientes hoje?</p>
+                        <div class="grid sm:grid-cols-2 gap-3">
+                            <button onclick="selectQuizStep1('Apenas por indicação e boca a boca')" class="p-4 rounded-xl border border-white/10 hover:border-gold bg-white/5 text-left text-sm transition">
+                                🤝 Apenas por indicação e boca a boca
+                            </button>
+                            <button onclick="selectQuizStep1('Pelo Instagram, mas sem site profissional')" class="p-4 rounded-xl border border-white/10 hover:border-gold bg-white/5 text-left text-sm transition">
+                                📱 Pelo Instagram, mas sem página própria
+                            </button>
+                            <button onclick="selectQuizStep1('Já temos site, mas é antigo e não gera contatos')" class="p-4 rounded-xl border border-white/10 hover:border-gold bg-white/5 text-left text-sm transition">
+                                🖥️ Temos site antigo que não traz clientes
+                            </button>
+                            <button onclick="selectQuizStep1('Estamos abrindo ou reposicionando a marca')" class="p-4 rounded-xl border border-white/10 hover:border-gold bg-white/5 text-left text-sm transition">
+                                🚀 Estamos abrindo ou renovando a empresa
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Passo 2 -->
+                    <div id="quiz-step-2" class="hidden space-y-4">
+                        <p class="font-semibold text-white text-base">2. Qual é o principal objetivo agora?</p>
+                        <div class="grid sm:grid-cols-2 gap-3">
+                            <button onclick="finishQuiz('Atrair mais clientes todos os dias no WhatsApp')" class="p-4 rounded-xl border border-white/10 hover:border-gold bg-white/5 text-left text-sm transition">
+                                📈 Receber mais pedidos de orçamento no WhatsApp
+                            </button>
+                            <button onclick="finishQuiz('Passar mais autoridade para cobrar mais caro')" class="p-4 rounded-xl border border-white/10 hover:border-gold bg-white/5 text-left text-sm transition">
+                                💎 Passar mais autoridade e parar de dar desconto
+                            </button>
+                        </div>
+                        <button onclick="resetQuiz()" class="text-xs text-slate-400 hover:text-white underline">← Voltar</button>
+                    </div>
+
+                    <!-- Resultado -->
+                    <div id="quiz-result" class="hidden bg-emerald-950/20 border border-emerald-500/30 rounded-2xl p-6 space-y-4">
+                        <div class="flex items-center gap-2 text-emerald-400 font-bold text-sm">
+                            <i data-lucide="sparkles" class="w-5 h-5"></i>
+                            <span>Diagnóstico Concluído!</span>
+                        </div>
+                        <p id="quiz-summary" class="text-slate-300 text-sm leading-relaxed"></p>
+                        <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                            <a id="quiz-whatsapp-btn" href="#" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-dark font-bold px-6 py-3.5 rounded-xl text-center text-sm transition flex items-center justify-center gap-2">
+                                <span>Receber Proposta no WhatsApp</span>
+                                <i data-lucide="send" class="w-4 h-4"></i>
+                            </a>
+                            <button onclick="resetQuiz()" class="px-4 py-3 text-xs text-slate-400 hover:text-white">Refazer teste</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-20 px-4 sm:px-6 border-t border-white/5">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="font-display font-bold text-3xl text-white text-center mb-10">Perguntas Frequentes</h2>
+            <div class="space-y-3" id="faq-list">
+                <!-- FAQ injetado via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 px-4 sm:px-6 border-t border-white/10 text-center text-slate-500 text-sm">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="font-display font-bold text-white text-lg">
+                VÉRTICE<span class="text-gold">.</span>
+            </div>
+            <p>© 2026 Vértice Digital. Todos os direitos reservados.</p>
+            <a href="https://wa.me/5511999999999" target="_blank" class="text-gold hover:underline">Contato Comercial</a>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS DE INTERATIVIDADE -->
+    <script>
+        // Inicializa ícones Lucide
+        lucide.createIcons();
+
+        // 1. Dados do Preview Interativo da Hero
+        const heroData = {
+            clinica: {
+                tag: "Odontologia & Estética",
+                title: "Clínica Lumina",
+                before: "Perfil só com fotos de procedimentos e sem link organizado.",
+                after: "Página com agendamento rápido e galeria de sorrisos que aumentou em 3x os pedidos de avaliação.",
+                metric: "+185% em agendamentos"
+            },
+            contabil: {
+                tag: "Assessoria Empresarial",
+                title: "Contabiliza Assessoria",
+                before: "Imagem tradicional que fazia clientes compararem apenas preço de mensalidade.",
+                after: "Vitrine executiva com simulador de economia tributária que atrai empresas maiores.",
+                metric: "Ticket médio 2.4x maior"
+            },
+            advocacia: {
+                tag: "Direito Empresarial & Civil",
+                title: "Mendes & Associados",
+                before: "Dependia 100% de indicação e não aparecia nas buscas locais.",
+                after: "Página de autoridade com triagem automática de casos direto para o WhatsApp.",
+                metric: "Atendimento 100% qualificado"
+            }
+        };
+
+        function switchHeroPreview(key) {
+            const item = heroData[key];
+            document.querySelectorAll('.hero-tab').forEach(btn => {
+                btn.classList.remove('bg-gold', 'text-dark');
+                btn.classList.add('bg-white/5', 'text-slate-300');
+            });
+            event.target.classList.remove('bg-white/5', 'text-slate-300');
+            event.target.classList.add('bg-gold', 'text-dark');
+
+            document.getElementById('hero-preview-content').innerHTML = `
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-semibold text-gold bg-amber-500/10 px-2.5 py-1 rounded">${item.tag}</span>
+                    <span class="text-xs font-bold text-emerald-400">${item.metric}</span>
+                </div>
+                <h3 class="font-display font-bold text-xl text-white">${item.title}</h3>
+                <div class="p-3.5 rounded-xl bg-red-950/20 border border-red-500/20 text-xs text-slate-400">
+                    <strong class="text-red-400 block mb-1">Antes:</strong> ${item.before}
+                </div>
+                <div class="p-3.5 rounded-xl bg-emerald-950/20 border border-emerald-500/20 text-xs text-slate-200">
+                    <strong class="text-emerald-400 block mb-1">Depois da Página:</strong> ${item.after}
+                </div>
+            `;
+        }
+        // Carrega o primeiro item por padrão
+        document.getElementById('hero-preview-content').innerHTML = `
+            <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold text-gold bg-amber-500/10 px-2.5 py-1 rounded">${heroData.clinica.tag}</span>
+                <span class="text-xs font-bold text-emerald-400">${heroData.clinica.metric}</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white">${heroData.clinica.title}</h3>
+            <div class="p-3.5 rounded-xl bg-red-950/20 border border-red-500/20 text-xs text-slate-400">
+                <strong class="text-red-400 block mb-1">Antes:</strong> ${heroData.clinica.before}
+            </div>
+            <div class="p-3.5 rounded-xl bg-emerald-950/20 border border-emerald-500/20 text-xs text-slate-200">
+                <strong class="text-emerald-400 block mb-1">Depois da Página:</strong> ${heroData.clinica.after}
+            </div>
+        `;
+
+        // 2. Vitrine de Cases Filtrável
+        const casesData = [
+            {
+                category: 'saude',
+                sector: 'Saúde & Estética',
+                name: 'Instituto Odonto Prime',
+                desc: 'Página focada em implantes e estética dental com botão de avaliação rápida no WhatsApp.',
+                result: '32 novos pacientes no 1º mês'
+            },
+            {
+                category: 'servicos',
+                sector: 'Contabilidade & Finanças',
+                name: 'Contabiliza Assessoria',
+                desc: 'Posicionamento executivo para empresas do comércio, agro e serviços com simulador tributário.',
+                result: 'Autoridade imediata na região'
+            },
+            {
+                category: 'comercio',
+                sector: 'Imobiliária & Construtora',
+                name: 'Horizonte Empreendimentos',
+                desc: 'Vitrine de lançamentos com apresentação visual limpa e captação de compradores qualificados.',
+                result: '4x mais leads interessados'
+            }
+        ];
+
+        function filterCases(filter) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-gold', 'text-dark');
+                btn.classList.add('bg-white/5', 'text-slate-300');
+            });
+            event.target.classList.remove('bg-white/5', 'text-slate-300');
+            event.target.classList.add('bg-gold', 'text-dark');
+
+            renderCases(filter);
+        }
+
+        function renderCases(filter = 'todos') {
+            const filtered = filter === 'todos' ? casesData : casesData.filter(c => c.category === filter);
+            document.getElementById('cases-grid').innerHTML = filtered.map(c => `
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between hover:border-amber-500/40 transition">
+                    <div class="space-y-3">
+                        <span class="text-xs font-semibold text-gold uppercase tracking-wider">${c.sector}</span>
+                        <h3 class="font-display font-bold text-xl text-white">${c.name}</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">${c.desc}</p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-white/10 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-emerald-400">${c.result}</span>
+                        <a href="#diagnostico" class="text-xs font-bold text-white hover:text-gold transition">Quero um assim →</a>
+                    </div>
+                </div>
+            `).join('');
+        }
+        renderCases();
+
+        // 3. Lógica do Quiz Interativo
+        let quizAnswer1 = "";
+        function selectQuizStep1(answer) {
+            quizAnswer1 = answer;
+            document.getElementById('quiz-step-1').classList.add('hidden');
+            document.getElementById('quiz-step-2').classList.remove('hidden');
+        }
+
+        function finishQuiz(answer2) {
+            document.getElementById('quiz-step-2').classList.add('hidden');
+            document.getElementById('quiz-result').classList.remove('hidden');
+
+            const summaryText = `Para uma empresa que hoje atua "${quizAnswer1.toLowerCase()}" e busca "${answer2.toLowerCase()}", o ideal é uma Landing Page Interativa de Alta Autoridade conectada direto ao seu WhatsApp.`;
+            document.getElementById('quiz-summary').innerText = summaryText;
+
+            const phone = "5511999999999"; // TROQUE PELO SEU NÚMERO AQUI
+            const msg = encodeURIComponent(`Olá! Fiz o diagnóstico no site:\n- Cenário atual: ${quizAnswer1}\n- Objetivo: ${answer2}\nGostaria de saber como funciona para a minha empresa.`);
+            document.getElementById('quiz-whatsapp-btn').href = `https://wa.me/${phone}?text=${msg}`;
+        }
+
+        function resetQuiz() {
+            document.getElementById('quiz-result').classList.add('hidden');
+            document.getElementById('quiz-step-2').classList.add('hidden');
+            document.getElementById('quiz-step-1').classList.remove('hidden');
+        }
+
+        // 4. FAQ Sanfona
+        const faqs = [
+            {
+                q: "Em quanto tempo minha página fica pronta?",
+                a: "Após você enviar as informações básicas da empresa (logotipo, serviços e WhatsApp), entregamos a página completa e no ar em 3 a 5 dias úteis."
+            },
+            {
+                q: "Preciso entender de programação para mexer depois?",
+                a: "Não. Entregamos tudo funcionando no seu domínio oficial e damos suporte caso precise alterar textos, fotos ou telefones no futuro."
+            },
+            {
+                q: "Funciona bem no celular?",
+                a: "Sim. Mais de 85% dos clientes acessam pelo celular, por isso projetamos a página primeiro para abrir rápido e bonita na tela do smartphone."
+            }
+        ];
+
+        document.getElementById('faq-list').innerHTML = faqs.map((item, idx) => `
+            <div class="glass-card rounded-xl overflow-hidden">
+                <button onclick="toggleFaq(${idx})" class="w-full p-5 text-left font-semibold text-white text-sm flex items-center justify-between">
+                    <span>${item.q}</span>
+                    <i data-lucide="chevron-down" class="w-4 h-4 text-gold"></i>
+                </button>
+                <div id="faq-ans-${idx}" class="hidden px-5 pb-5 text-slate-400 text-sm leading-relaxed border-t border-white/5 pt-3">
+                    ${item.a}
+                </div>
+            </div>
+        `).join('');
+        lucide.createIcons();
+
+        function toggleFaq(idx) {
+            document.getElementById(`faq-ans-${idx}`).classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
